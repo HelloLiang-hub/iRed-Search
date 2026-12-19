@@ -1,0 +1,19 @@
+{
+  "name": "ired-search-skill",
+  "version": "1.2.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "Portable Agent Skill and CLI for searching Xiaohongshu notes, reading full content and comments, and exporting JSON for analysis.",
+  "bin": {
+    "ired-search": "scripts/xhs.js"
+  },
+  "scripts": {
+    "test": "node tests/test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "playwright-core": "1.56.1"
+  }
+}

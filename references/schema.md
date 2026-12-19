@@ -16,7 +16,7 @@
 | createdAt | string | ISO 时间 |
 | count | number | `notes.length` |
 | readContent | number | 读到非空正文的笔记数 |
-| commentsFetched | number | 结果中所有 `commentList` 的评论总数（含嵌套回复） |
+| commentsFetched | number | 各笔记 `commentList.length` 之和，仅计已读取的一级评论；嵌套回复见 `replies` |
 | historyId | string \| null | 对应历史记录 ID，保存失败时为 `null` |
 | warnings | string[] | 提示，例如链接缺少 `xsec_token`、关键词超过 10 个被截断、部分完成原因 |
 | message | string | 当次任务摘要 |
